@@ -11,6 +11,39 @@
 // 「簡潔に」ではなく、この字数で判断すること。
 window.DIGESTS = [
   {
+    date: "2026-12-04",
+    pick: "AI利用に月200回のノルマを課した中国企業の研究。半減すると質問は約30%減ったが、減った分の約9割は使い回しや私用で、業務の質問はほぼ変わらなかった。",
+    summary: [
+      "（国内・事例）参天製薬はCopilotの全社導入から約1年で、社員が約4000のAIエージェント(決まった作業を手伝うAI)を作成。稼働は約700(自社公表)。",
+      "Microsoftが12/1から、Microsoft 365の契約がなくてもCopilotを買えるようにした。中小向けは月18ドルからで、割引は12/31まで。",
+      "IDCの分析では、アジア太平洋(日本除く)で2025年に本番利用したAIのうち、目標指標を達成したのは37%だった。"
+    ],
+    topics: [
+      { title: "（失敗談）AI利用「月200回」を義務化、未達は罰金——回数は増えたが私用や使い回しも", why: "ITmedia NEWSが12/2に、香港大学の研究者らの論文(査読前とみられる)を紹介した。中国の医療機器大手が約5000人に月200回以上の利用を義務づけた事例。AIを1回でも使った社員は14.8%から59.1%に増えたが、全質問の31%は私用や無関係な内容だった。ノルマを100回に半減すると質問は約30%減り、その約9割は使い回しや私用。1社の結果である点に注意。利用回数を目標にしている職場は、指標を見直す材料になる。", idea: "うちのAI活用の目標は回数になっていないか。仕事が良くなったことを何で測るか", tag: "事例" },
+      { title: "（国内・事例）参天製薬、Copilot導入約1年で社員が約4000のAIエージェントを作成", why: "MONOistが11/30に報じた。2025年11月に全社展開を始め、約180人の「AIアンバサダー」(周りに使い方を広める役)が支える。作られたエージェントは約4000、稼働中は約700。9月の社内調査では89%が積極的に使っていると回答した。数字は同社の公表で、第三者の検証はない。Microsoft 365がある会社なら、推進役を各部署に置く進め方は参考になる。作った数と使われ続ける数の差にも注目したい。", idea: "うちの部署で推進役を1人決めるなら誰か。作ったAIが使われなくなったら誰が片づけるか", tag: "国内" },
+      { title: "Microsoft、Copilotを単体で販売開始——Microsoft 365の契約なしでも利用可能に", why: "Microsoftが12/1に発表した。中小企業向けのCopilot Businessは、年払いで1人月18ドル(12/31までの初年度向け割引)、通常は21ドル。Google Workspace向けの連携機能も付く。WordやExcelの中で使うには、各アプリのライセンスが別に必要とする解説もある。高度な自動処理は使った分の追加料金になるとの情報もある。Googleを使う会社や取引先にも選択肢が広がる。見積もりの前に公式の料金ページで条件を確認したい。", idea: "AIの費用を稟議に書くなら、月額のほかに何の費用が乗るか", tag: "海外" },
+      { title: "（失敗談・DX）本番のAIで目標達成は37%——IDCがアジア太平洋(日本除く)を分析", why: "ITmedia エンタープライズが12/3に報じた。2025年に本番利用を始めたAIのうち、KPI(成果を測る目標指標)を達成したのは37%という調査結果。一方で78%の組織が、2027年の支出の上位3項目にAIを入れる計画。隠れた費用が予算の3倍以上になるとの推計もある。日本は対象外で、推計は検証された実績ではない。社内で導入を提案する人は、始める前に達成条件とやめる条件を決めておく材料になる。", idea: "いま試しているAIは、いつ、どの数字がどうなら続けるのをやめるか", tag: "DX" },
+      { title: "「AI社員」と呼ぶと確認が甘くなる場合も——ボストン大学とBCGの実験", why: "ITmedia NEWSが12/4に紹介した。人事・財務の管理職が、誤りを仕込んだ書類を点検する実験(分析対象813人)。全体では、作成者をAIツール、AI社員、人間の部下のどれと伝えても有意な差はなかった。ただしAIを組織図に載せている企業の管理職に限ると、「AI社員」作と伝えた場合の誤り発見が17%少なかった。一部の層の結果なので断定はできない。AIに役職や名前を付ける前に、最後に確認する人を決めておきたい。", idea: "AIが作った資料に誤りがあったとき、うちでは誰の責任になるか", tag: "DX" },
+      { title: "（国内）Sakana AIが公式スマホアプリを公開——無料で利用可能", why: "12/3のAIニュースまとめ(note・MetAI)によると、東京のAI企業Sakana AIが、対話AI「Sakana Chat」の公式アプリをApp StoreとGoogle Playで公開した。無料で、Web版と同じ機能が使え、有料プランも予定している。国内企業のサービスを手元で試せる機会になる。公式発表は未確認。業務の情報を入れる前に、会社のルールと利用規約(入力内容が学習に使われるかなど)を確認したい。", idea: "新しいAIアプリが出たとき、社員が業務で使ってよいかを誰がいつ判断するか", tag: "国内" }
+    ],
+    small: [
+      "Metaは、AI作と表示していない写実的なAI生成コンテンツを、InstagramとFacebookのおすすめから外す方針(note・MetAI経由、原文未確認)。広報でAI画像を使う人は要確認。",
+      "富士通がゼロから開発した国産AIモデルを発表したと、ITmedia AI＋が12/4に掲載(見出しのみ確認)。",
+      "Claude Code v2.1.336が12/3付で公開。組織の管理画面から配る設定に、フック(決まった時に自動で処理を動かす仕組み)などが追加された(第三者の更新まとめ経由)。"
+    ],
+    sources: [
+      { title: "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末 (ITmedia NEWS)", url: "https://www.itmedia.co.jp/news/article/2612/02/2000003598/" },
+      { title: "参天製薬のCopilot全社導入 (MONOist)", url: "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html" },
+      { title: "Expanding the availability of Copilot (Microsoft Tech Community)", url: "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077" },
+      { title: "Microsoft will now sell you Copilot without the 365 baggage (The Register)", url: "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973" },
+      { title: "IDCによるアジア太平洋のAI本番利用の分析 (ITmedia エンタープライズ)", url: "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html" },
+      { title: "AI社員と管理職の確認に関する実験 (ITmedia NEWS)", url: "https://www.itmedia.co.jp/news/article/2612/04/2000003675/" },
+      { title: "今日のAIニュースTOP10 2026年12月3日 (note・MetAI)", url: "https://note.com/metai/n/n871b8fc0b3ec" },
+      { title: "ITmedia AI＋", url: "https://www.itmedia.co.jp/aiplus/" },
+      { title: "Claude Code Changelog (gradually.ai)", url: "https://www.gradually.ai/en/changelogs/claude-code/" }
+    ]
+  },
+  {
     date: "2026-11-29",
     pick: "デロイト調査で、生成AIを全社導入した大手は62.1%（前年47.0%）。人員が増えたのはIT部門、減ったのは経理・財務と人事・総務が目立つ。",
     summary: [
