@@ -11,6 +11,35 @@
 // 「簡潔に」ではなく、この字数で判断すること。
 window.DIGESTS = [
   {
+    date: "2026-12-09",
+    pick: "AIの利用量(トークン)を2倍にしても、成果は約1割増にとどまった。技術者404人の分析で、利用量を目標にする職場への警告になる。",
+    summary: [
+      "JetBrains社員404人の分析：同じ人でAIの利用量が2倍の週、コミット(作業の記録)数は約10%増。全体の最大約4割は成果と連動しなかったと推計。",
+      "ハーバード大が655社・約72万人を分析：AIを入れて12か月後、コード量は増えたが、タスク完了数は助手型で1.5%減、エージェント型で13.7%増。",
+      "（国内）川崎重工が神戸の介護施設で、介護ロボットHome LEOの5日間の試験運用を開始。2028会計年度の商用化を目指す(二次情報)。"
+    ],
+    topics: [
+      { title: "企業「もっとAI使え」→利用量2倍でも成果は1割増——JetBrainsのエンジニア404人を分析", why: "ITmedia NEWSが12/9に紹介した。カーネギーメロン大、JetBrains、カリフォルニア大アーバイン校の論文で、5週間の利用データを使った。同じ人でも、トークン(AIが処理した文字量の単位)を2倍使った週のコミット数は約10%増にとどまる。同じコミット数の週でも、利用量の上位と下位で39〜240倍の開きがあった。単一企業のデータで、アンケートは自己申告。利用量や回数を目標にしている職場は、成果の測り方を見直す材料になる。", idea: "うちのAI活用の目標は、使った量になっていないか。成果を何の数字で見るか", tag: "事例" },
+      { title: "AI導入12か月後、コードは増えたがタスク完了は伸びにくい——ハーバード大が655社を分析", why: "ITmedia NEWSが12/9に紹介した。開発分析サービスJellyfishを使う655社・約72万人の作業履歴(2021年1月〜2026年8月)を分析した論文。導入12か月後、コード追加行数は助手型AIで+30.4%、自律的に動くエージェント型で+44.0%。一方、Jiraのタスク完了数は-1.5%と+13.7%。技術者の雇用に有意な変化はなかった。見出しの「2031年に最大76%減」は、記事の2ページ目が未確認で根拠を確かめていない。成果は、コードを書く量ではなく後工程の確認がどこで詰まるかで決まる、という見方の材料になる。", idea: "うちでAIが作業を速くしても、その先の確認や承認で詰まるのはどこか", tag: "DX" },
+      { title: "（国内）川崎重工、神戸の介護施設で介護ロボットHome LEOを5日間試験運用", why: "米AIニュースのThe Neuronが12/8付で紹介した(元は国内ニュースサイトとされるが、元記事は未確認)。入居者との会話、移動時の付き添い、日常活動の記録を評価する。人手不足の軽減と、2028会計年度の商用化に向けた意見集めが狙い。試験は短期間で、効果の数字は出ていない。介護や現場作業の人手不足に、AIロボットがどこまで入れるかを考える材料になる。", idea: "うちの現場で人手不足の作業のうち、AIやロボットに任せたい作業と、人に残したい作業はどれか", tag: "国内" },
+      { title: "OpenAI、ChatGPTのAIエージェント「dots」専用のメールアドレスを提供開始", why: "ITmedia NEWSが12/9に報じた。dotsは常時動くエージェント(自分で作業を進めるAI)。専用のアドレスにメールで指示を送れるほか、第三者のメールを転送・CC追加して日程調整などを任せられる。まずProとBusiness向けで、Enterpriseはプレビュー、Plusは近日提供予定。公式の告知は未確認。社外の人とのやり取りをAIが代行する形で、情報漏えいや誤送信を防ぐ社内ルールが先に必要になる。", idea: "AIが社外の人にメールを送ってよいか、うちでは誰が決めるか", tag: "海外" },
+      { title: "Google「Nano Banana 3」公開——画像を背景・文字ごとに分けて編集、透過背景やSVG出力も", why: "ITmedia AI＋が12/9に報じた(Googleは現地12/8発表)。画像を背景・物体・文字のレイヤーに分けて直せ、色コード指定や透過背景、SVG形式での出力(APIまたはGoogle Flow)ができる。生成画像には電子透かしSynthIDと来歴情報C2PAが付く。Geminiアプリ、Flow、APIで順次提供で、料金や無料版の条件は未確認。資料やバナーの画像を作る人は試しやすい。社外向けに使う前に、社内の画像生成ルールの確認が先になる。", idea: "うちで資料やチラシにAI画像を使うとき、使ってよい範囲を決めた人はいるか", tag: "海外" }
+    ],
+    small: [
+      "Claude Code v2.1.334が12/1に公開と第三者サイトが伝える(モデル選択画面の検索、/code-reviewでREVIEW.md対応など)。公式の更新履歴は未確認。",
+      "Anthropicが次世代モデルの事前学習を少なくとも6週間遅らせ、1月に延期と報じられた(第三者の週報経由、未確認)。"
+    ],
+    sources: [
+      { title: "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる (ITmedia NEWS)", url: "https://news.yahoo.co.jp/articles/bf7e66d2aa1f40311c0a050c10466533882d3d47" },
+      { title: "ITエンジニア雇用、2031年に最大76%減の試算 ハーバード大が655社を分析 (ITmedia NEWS)", url: "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261209_2000003718" },
+      { title: "Everything That Happened in AI Today, December 8, 2026 (The Neuron)", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/" },
+      { title: "ChatGPT専用メアド取得可能に dotsが送受信を代理 (ITmedia NEWS)", url: "https://news.yahoo.co.jp/articles/d5012268d84e0be66383f52d0000f1aeaacdaa8c" },
+      { title: "Google Nano Banana 3 公開 (ITmedia AI＋)", url: "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/" },
+      { title: "Claude Code 2.1.334 (claudekit)", url: "https://claudekit.io/en/updates/claude-code-2-1-334/" },
+      { title: "AI weekly recap week 06 december 2026 (buildfastwithai)", url: "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026" }
+    ]
+  },
+  {
     date: "2026-12-08",
     pick: "JR九州が、コードの9割超をGeminiで書いたと公表。外注で約1年かかった開発が、社内で2〜3か月になったという(Google提供の事例資料が元)。",
     summary: [
